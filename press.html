@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Slideshow</title>
+    <link rel="stylesheet" href="../templates/press_files/styles_press.css">
+    <link rel="stylesheet" href="../templates/index_files/style.css">
+</head>
+<body>
+    <div id="wrapper">
+        <div id="inner">
+            <div id="header">
+                <img src="../templates/image/index_logo.jpg" width="1260" height="100" alt="Index logo">
+            </div>
+
+            <div id="nav-menu">
+                <div class="dropdown">
+                    <a href="../templates/index.html">
+                        <button class="dropbtn">Home</button>
+                    </a>
+                </div>
+<!--
+                <div class="dropdown">
+                    <button class="dropbtn">Research</button>
+                    <div class="dropdown-content">
+                        <a href="#">Publications</a>
+                        <a href="#">Research Interests</a>
+                        <a href="#">Patents</a>
+                        <a href="#">Books written</a>
+                        <a href="#">(selected) Invited talks/tutorials</a>
+                    </div>
+                </div>-->
+
+                <div class="dropdown">
+                    <button class="dropbtn">Projects</button>
+                </div>
+
+                <div class="dropdown">
+                    <button class="dropbtn">Awards</button>
+                    <div class="dropdown-content">
+                        <a href="../templates/awards.html">Awards and honours</a>
+                        <!-- <a href="#">Professional society Activities/Editorial Board memberships</a> -->
+                        <!-- <a href="#">National level advisory committees</a> -->
+                    </div>
+                </div>
+            <!--
+                <div class="dropdown">
+                    <button class="dropbtn">Academics</button>
+                    <div class="dropdown-content">
+                        <a href="#">PHD Students</a>
+                        <a href="#">International collaboration</a>
+                    </div>
+                </div>-->
+
+                <div class="dropdown">
+                    <!-- <button class="dropbtn">About us</button> -->
+                </div>
+
+                <div class="dropdown">
+                    <a href="#"><button class="dropbtn">Press</button></a>
+                </div>
+
+                <div class="dropdown">
+                    <button class="dropbtn">Resources</button>
+                    <div class="dropdown-content">
+                        <a href="../templates/ctb.html">Coffee Table Book</a>
+                        <!-- <a href="#">Reports</a> -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="slideshow-container">
+                <!-- First image -->
+                <div class="mySlides fade">
+                    <img src="../templates/press_files/a.jpg" width="50%" alt="Image 1">
+                </div>
+
+                <!-- Second image -->
+                <div class="mySlides fade">
+                    <img src="../templates/press_files/b.jpg" width="100%" alt="Image 2">
+                </div>
+
+                <!-- Third image -->
+                <div class="mySlides fade">
+                    <img src="../templates/press_files/c.jpg" width="100%" alt="Image 3">
+                </div>
+
+                <!-- Fourth image -->
+                <div class="mySlides fade">
+                    <img src="../templates/press_files/d.jpg" width="100%" alt="Image 4">
+                </div>
+
+                <!-- Fifth image -->
+                <div class="mySlides fade">
+                    <img src="../templates/press_files/e.jpg" width="100%" alt="Image 5">
+                </div>
+
+                <!-- Left and right controls -->
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+            </div>
+
+            <script src="../templates/press_files/script.js"></script>
+        </div>
+    </div>
+</body>
+</html>
